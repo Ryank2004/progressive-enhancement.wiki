@@ -41,7 +41,7 @@ De core functionality van dit component is dat de gebruik de vraag en het antwoo
 
 ![IMG_0806](https://github.com/Ryank2004/progressive-enhancement/assets/25478764/b3a65ba3-3728-4654-b3ef-c3674387cb72)
 
-De HTML is vrij simpel. Ik hoopte dat ik in één details tag meerdere summaries en p's kon neerzetten. Jammer genoeg moet ik om elke vraag een losse details tag zetten zoals:
+De HTML is vrij simpel. Ik hoopte dat ik in één details element meerdere summaries en p's kon neerzetten. Jammer genoeg moet ik om elke vraag een losse details element zetten zoals:
 
 ```html
 
@@ -61,4 +61,9 @@ De HTML is vrij simpel. Ik hoopte dat ik in één details tag meerdere summaries
 
 ```
 
-4
+4. Bij deze stap ga ik kijken of de eerste laag (HTML) zal werken op verschillende browsers en versies.
+
+Hier zie je dat de details en summary elementen werken op bijna alle versies van elke browser. IE tel ik niet mee. Als je dus echt een hele oude browser hebt kan het niet werken. Dan heb je gewoon pech ;)
+
+<img width="762" alt="Screenshot 2024-03-30 at 18 12 38" src="https://github.com/Ryank2004/progressive-enhancement/assets/25478764/dbaf612d-dc84-4ae4-9482-ee9a0f67520f">
+
