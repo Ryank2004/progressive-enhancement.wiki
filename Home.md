@@ -34,10 +34,10 @@ Aanpak (per component). Minimaal 3 van de 8
 ##  Component 1 (FAQ)
 
 
-1. Dit component "veelgestelde vragen" word gebruikt om vragen van de gebruiker direct te kunnen beantwoorden. Zo hoeft de gebruiker niet contact op te nemen met de organisatie om antwoord te krijgen op zijn of haar vraag. Vaak zijn dit ook hele simpele vragen. 
+### 1. Dit component "veelgestelde vragen" word gebruikt om vragen van de gebruiker direct te kunnen beantwoorden. Zo hoeft de gebruiker niet contact op te nemen met de organisatie om antwoord te krijgen op zijn of haar vraag. Vaak zijn dit ook hele simpele vragen. 
 De core functionality van dit component is dat de gebruik de vraag en het antwoord moet kunnen lezen. Verdere animaties en styling is voor de functionaliteit niet nodig.
 
-2 & 3. Hier een schets van het component. De paarse kleur geeft de interactie weer. De vraag klapt dus uit en het plusje veranderd in een kruisje. Ik heb links van de schets wat HTML neergezet. Dankzij de tip van Krijn in de code heb ik het "detail" element opgezocht. Met dit element kan je automatisch een summary met een pijltje laten zien. Wanneer de gebruiker hierop klikt word de tekst laten zien die erbij hoort.
+### 2 & 3. Hier een schets van het component. De paarse kleur geeft de interactie weer. De vraag klapt dus uit en het plusje veranderd in een kruisje. Ik heb links van de schets wat HTML neergezet. Dankzij de tip van Krijn in de code heb ik het "detail" element opgezocht. Met dit element kan je automatisch een summary met een pijltje laten zien. Wanneer de gebruiker hierop klikt word de tekst laten zien die erbij hoort.
 
 ![IMG_0806](https://github.com/Ryank2004/progressive-enhancement/assets/25478764/b3a65ba3-3728-4654-b3ef-c3674387cb72)
 
@@ -61,7 +61,7 @@ De HTML is vrij simpel. Ik hoopte dat ik in één details element meerdere summa
 
 ```
 
-4. Bij deze stap ga ik kijken of de eerste laag (HTML) zal werken op verschillende browsers en versies.
+### 4. Bij deze stap ga ik kijken of de eerste laag (HTML) zal werken op verschillende browsers en versies.
 
 Hier zie je dat de details en summary elementen werken op bijna alle versies van elke browser. IE tel ik niet mee. Als je dus echt een hele oude browser hebt kan het niet werken. Dan heb je gewoon pech ;)
 
