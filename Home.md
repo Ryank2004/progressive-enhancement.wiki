@@ -61,7 +61,9 @@ De HTML is vrij simpel. Ik hoopte dat ik in één details element meerdere summa
 
 ```
 
-### 4. Bij deze stap ga ik kijken of de eerste laag (HTML) zal werken op verschillende browsers en versies.
+### 4. 
+
+Bij deze stap ga ik kijken of de eerste laag (HTML) zal werken op verschillende browsers en versies.
 
 Hier zie je dat de details en summary elementen werken op bijna alle versies van elke browser. IE tel ik niet mee. Als je dus echt een hele oude browser hebt kan het niet werken. Dan heb je gewoon pech ;)
 
