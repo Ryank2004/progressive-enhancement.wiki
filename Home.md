@@ -117,7 +117,7 @@ summary::-webkit-details-marker {
 
 ```
 
-Het gebruik van de CSS-regel summary::-webkit-details-marker { display: none; } werkt om de standaardpijl in browsers zoals Safari en Chrome te verbergen door zich te richten op een specifiek pseudo-element, namelijk ::-webkit-details-marker. Dit pseudo-element wordt gebruikt door browsers die de WebKit- en Blink-renderingengines gebruiken (waaronder Safari en Chrome) om de standaard pijlindicator weer te geven die verschijnt naast het <summary> element binnen een <details> element.
+Het gebruik van de CSS-regel summary::-webkit-details-marker { display: none; } werkt om de standaardpijl in browsers zoals Safari en Chrome te verbergen door zich te richten op een specifiek pseudo-element, namelijk ::-webkit-details-marker. Dit pseudo-element wordt gebruikt door browsers die de WebKit- en Blink-renderingengines gebruiken (waaronder Safari en Chrome) om de standaard pijlindicator weer te geven die verschijnt naast het summary element binnen een details element.
 
 
 ### 7 & 8.
