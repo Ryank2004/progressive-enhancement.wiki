@@ -101,7 +101,23 @@ En om de achtergrond kleur te veranderen wanneer de vraag geopend is:
 	}
 ```
 
-Ik heb vervolgens al mijn CSS door CanIUse gehaald en er kwam niks opvallends uit. 
+**CanIUse**
+
+Ik loop tegen één probleem aan. Op Chrome overschrijft inline-flex de default settings van het details element. Safari doet dit niet, waardoor ik het kruisje en het pijltje te zien krijg. Waarom is dat?
+
+In Chrome (en de meeste andere browsers die op Blink of WebKit gebaseerd zijn, met uitzondering van Safari), wanneer je een aangepaste stijl zoals display: inline-flex toepast op het <summary> element, overschrijft dit de standaard pijl-indicator volledig. Dit komt omdat Chrome deze indicator als een pseudo-element behandelt dat binnen de rendering-context van het <summary> element valt; als je de weergave wijzigt, beïnvloed je dus ook de zichtbaarheid en het gedrag van deze pijl.
+
+Safari, aan de andere kant, behandelt de standaard pijl-indicator van het <details> element anders. In plaats van het te zien als een direct deel van het <summary> element, lijkt Safari het meer als een buitenaanhangsel te behandelen dat niet wordt beïnvloed door de stijlen toegepast op <summary>. Dit betekent dat veranderingen in de weergave-eigenschappen van het <summary> element niet noodzakelijk invloed hebben op de zichtbaarheid van de pijl in Safari.
+
+```CSS
+
+summary::-webkit-details-marker {
+    display: none; /* Probeert de standaard pijl in Chrome en sommige versies van Safari te verbergen */
+}
+
+```
+
+Het gebruik van de CSS-regel summary::-webkit-details-marker { display: none; } werkt om de standaardpijl in browsers zoals Safari en Chrome te verbergen door zich te richten op een specifiek pseudo-element, namelijk ::-webkit-details-marker. Dit pseudo-element wordt gebruikt door browsers die de WebKit- en Blink-renderingengines gebruiken (waaronder Safari en Chrome) om de standaard pijlindicator weer te geven die verschijnt naast het <summary> element binnen een <details> element.
 
 
 ### 7 & 8.
