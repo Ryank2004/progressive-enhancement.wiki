@@ -71,3 +71,20 @@ Hier zie je dat de details en summary elementen werken op bijna alle versies van
 
 <img width="762" alt="Screenshot 2024-03-30 at 18 12 38" src="https://github.com/Ryank2004/progressive-enhancement/assets/25478764/dbaf612d-dc84-4ae4-9482-ee9a0f67520f">
 
+### 5 % 6.
+
+Ik vond de CSS niet lastig, door de tips van Krijn kwam ik er snel achter dat het details element een open en close state heeft. Dit heb ik als volgt gebruik voor het maken van het + icoon met animatie.
+
+```CSS
+
+summary::before {
+	content: "+";
+	font-size: 2em;
+	margin-right: 5px;
+	transition: transform 0.2s ease;
+	}
+
+details[open] summary::before {
+	transform: rotate(45deg);
+	}
+```
