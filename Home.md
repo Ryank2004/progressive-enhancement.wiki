@@ -112,7 +112,7 @@ Safari, aan de andere kant, behandelt de standaard pijl-indicator van het <detai
 ```CSS
 
 summary::-webkit-details-marker {
-    display: none; /* Probeert de standaard pijl in Chrome en sommige versies van Safari te verbergen */
+    display: none;
 }
 
 ```
