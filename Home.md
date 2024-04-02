@@ -101,4 +101,10 @@ En om de achtergrond kleur te veranderen wanneer de vraag geopend is:
 	}
 ```
 
+Ik heb vervolgens al mijn CSS door CanIUse gehaald en er kwam niks opvallends uit. 
+
+
+### 7 & 8.
+
+Bij dit component is het niet van toepassing om nog meer CSS of eventueel JS toe te voegen. Krijn zei in de code al dat je dit component helemaal in CSS en HTMl kon maken. Dat heb ik ook gedaan.
 
