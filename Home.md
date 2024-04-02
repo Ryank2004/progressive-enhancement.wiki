@@ -105,9 +105,9 @@ En om de achtergrond kleur te veranderen wanneer de vraag geopend is:
 
 Ik loop tegen één probleem aan. Op Chrome overschrijft inline-flex de default settings van het details element. Safari doet dit niet, waardoor ik het kruisje en het pijltje te zien krijg. Waarom is dat?
 
-In Chrome (en de meeste andere browsers die op Blink of WebKit gebaseerd zijn, met uitzondering van Safari), wanneer je een aangepaste stijl zoals display: inline-flex toepast op het <summary> element, overschrijft dit de standaard pijl-indicator volledig. Dit komt omdat Chrome deze indicator als een pseudo-element behandelt dat binnen de rendering-context van het <summary> element valt; als je de weergave wijzigt, beïnvloed je dus ook de zichtbaarheid en het gedrag van deze pijl.
+In Chrome (en de meeste andere browsers die op Blink of WebKit gebaseerd zijn, met uitzondering van Safari), wanneer je een aangepaste stijl zoals display: inline-flex toepast op het summary element, overschrijft dit de standaard pijl-indicator volledig. Dit komt omdat Chrome deze indicator als een pseudo-element behandelt dat binnen de rendering-context van het summary element valt; als je de weergave wijzigt, beïnvloed je dus ook de zichtbaarheid en het gedrag van deze pijl.
 
-Safari, aan de andere kant, behandelt de standaard pijl-indicator van het <details> element anders. In plaats van het te zien als een direct deel van het <summary> element, lijkt Safari het meer als een buitenaanhangsel te behandelen dat niet wordt beïnvloed door de stijlen toegepast op <summary>. Dit betekent dat veranderingen in de weergave-eigenschappen van het <summary> element niet noodzakelijk invloed hebben op de zichtbaarheid van de pijl in Safari.
+Safari, aan de andere kant, behandelt de standaard pijl-indicator van het <details> element anders. In plaats van het te zien als een direct deel van het summary element, lijkt Safari het meer als een buitenaanhangsel te behandelen dat niet wordt beïnvloed door de stijlen toegepast op summary. Dit betekent dat veranderingen in de weergave-eigenschappen van het summary element niet noodzakelijk invloed hebben op de zichtbaarheid van de pijl in Safari.
 
 ```CSS
 
